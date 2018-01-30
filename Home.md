@@ -1,0 +1,6 @@
+Welcome to the cs_5551_pikachu_labaasignments wiki!
+
+2.Github Account
+
+
+https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/assignm1%20pic.PNG
