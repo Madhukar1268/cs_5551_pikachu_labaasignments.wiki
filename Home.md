@@ -1,6 +1,8 @@
+2.Github account with source and destination directories in local github and pushing it to remote.
+
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assignm1%20pic.PNG)
 
-
+3.created board and made 3 milestones with 5 tasks in each in github account and also there analytical graph
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assign3-qn3A1.PNG)
 
@@ -26,6 +28,7 @@
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/asgn2%20-qa3.PNG)
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assgn3-qa3bb.PNG)
+
 
 
 
