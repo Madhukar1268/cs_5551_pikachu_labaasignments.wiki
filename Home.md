@@ -16,6 +16,8 @@
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assgn-1-it-3b.PNG)
 
 
+![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assignm1%20pic.PNG)
+
 
 2.Github Account
 
