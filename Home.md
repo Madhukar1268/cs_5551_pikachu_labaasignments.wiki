@@ -10,9 +10,6 @@
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assign3-it-2b.PNG)
 
 
-
-
-
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assign3-qn3%20it-2.PNG)
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assign3-it-2b.PNG)
@@ -22,9 +19,6 @@
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assgn-1-it-3b.PNG)
 
 
-
-
-
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/asgn2%20-qa3.PNG)
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assgn3-qa3bb.PNG)
@@ -32,9 +26,7 @@
 4. wiki page with the screen shots of analytical graphs of
 
 
-https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/4th%20question%20pics/wiki%20ass-2.PNG
-
-https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/4th%20question%20pics/wiki%20ass3.PNG
+![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/4th%20question%20pics/wiki%20ass%204.PNG)
 
 
 
