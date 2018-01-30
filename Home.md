@@ -26,7 +26,10 @@
 4. wiki page with the screen shots of analytical graphs of
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/4th%20question%20pics/wiki%20ass-2.PNG)
 
+![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/4th%20question%20pics/wiki%20ass3.PNG)
+
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/4th%20question%20pics/wiki%20ass%204.PNG)
+
 
 
 
