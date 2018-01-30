@@ -1,10 +1,10 @@
 1.Andriod studio
-Create new project
-Name the activity as hello wordld
-write the code for hello world
-Run the code
-select the device-(phone)Nexus5
-after assigning it the preview is displayed in the mobile
+a.Create new project
+b.Name the activity as hello wordld
+c.write the code for hello world
+d.Run the code
+e.select the device-(phone)Nexus5
+f.after assigning it the preview is displayed in the mobile
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/andriod%20helloworld/andriod%20hello%20world.PNG)
 
