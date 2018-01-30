@@ -1,6 +1,8 @@
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assign3-qn3A1.PNG)
 
+![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/aasign3-qn3A2.PNG)
+
 
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assgn-1-it-3b.PNG)![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assign3-qn3%20it-2.PNG)Welcome to the cs_5551_pikachu_labaasignments wiki!
@@ -12,6 +14,9 @@
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assign-qn3-it3(a).PNG)
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assgn-1-it-3b.PNG)
+
+
+
 2.Github Account
 
 
@@ -19,11 +24,6 @@ https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/assig
 
 3.
 
-https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assignm1%20pic.PNG
-
-https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/asgn2%20-qa3.PNG
-
-https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assgn3-qa3bb.PNG
 
 
 
