@@ -1,3 +1,14 @@
+1.Andriod studio
+Create new project
+Name the activity as hello wordld
+write the code for hello world
+Run the code
+select the device-(phone)Nexus5
+after assigning it the preview is displayed in the mobile
+
+![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/andriod%20helloworld/andriod%20hello%20world.PNG)
+
+
 2.Github account with source and destination directories in local github and pushing it to remote.
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assignm1%20pic.PNG)
