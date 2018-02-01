@@ -1,4 +1,5 @@
 ### Team Contribution
+
 We worked as a team and shared the work and later shared the knowledge. Each persons contribution is 50%.
 
 ### Bank ATM Class Diagram
@@ -7,32 +8,32 @@ The following is the class diagram for Bank ATM application. It has operations l
 
 ![atm](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/Bank%20ATM/BANK%20ATM.png)
 
-
-
 ### Andriod studio Hello World Programme
-a.Create new project
-b.Name the activity as hello wordld
-c.write the code for hello world
-d.Run the code
-e.select the device-(phone)Nexus5
-f.after assigning it the preview is displayed in the mobile
 
-Andriod preview.
+1. Create new project
+2. Name the activity as hello wordld
+3. write the code for hello world
+4. Run the code
+5. select the device-(phone)Nexus5
+6. after assigning it the preview is displayed in the mobile
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/andriod%20helloworld/andriod%20preview.PNG)
-
-
 
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/andriod%20helloworld/andriod%20hello%20world.PNG)
 
 ### Github Account
-Github account with source and destination directories in local github and pushing it to remote.
+
+1. Created a repository on github
+2. clone it to desktop
+3. Add source and documentation directories
+4. commit to master
+5. Finally upload to Github server by pressing "upload to origin".
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assignm1%20pic.PNG)
 
 ### Zenhub
-created board and made 3 milestones with 5 tasks in each in github account and also there analytical graph
+created board and made 3 milestones with 5 tasks on zenhub and their analytical graph is captured
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assign3-qn3A1.PNG)
 
@@ -53,6 +54,7 @@ created board and made 3 milestones with 5 tasks in each in github account and a
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assgn3-qa3bb.PNG)
 
 ### Analytics Graph for sprint
+
 screen shots of analytical graph
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/4th%20question%20pics/wiki%20ass-2.PNG)
