@@ -1,4 +1,4 @@
-1.Andriod studio
+### Andriod studio Hello World Programme
 a.Create new project
 b.Name the activity as hello wordld
 c.write the code for hello world
@@ -11,12 +11,13 @@ Andriod preview.
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/andriod%20helloworld/andriod%20hello%20world.PNG)
 
-
-2.Github account with source and destination directories in local github and pushing it to remote.
+### Github Account
+Github account with source and destination directories in local github and pushing it to remote.
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assignm1%20pic.PNG)
 
-3.created board and made 3 milestones with 5 tasks in each in github account and also there analytical graph
+### Zenhub
+created board and made 3 milestones with 5 tasks in each in github account and also there analytical graph
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assign3-qn3A1.PNG)
 
@@ -38,13 +39,18 @@ Andriod preview.
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assgn3-qa3bb.PNG)
 
-4. wiki page with the screen shots of analytical graphs of
+### Analytics Graph for sprint
+screen shots of analytical graph
+
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/4th%20question%20pics/wiki%20ass-2.PNG)
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/4th%20question%20pics/wiki%20ass3.PNG)
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/4th%20question%20pics/wiki%20ass%204.PNG)
 
+### Bank ATM Class Diagram
+
+![atm](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/Bank%20ATM/BANK%20ATM.png)
 
 
 
