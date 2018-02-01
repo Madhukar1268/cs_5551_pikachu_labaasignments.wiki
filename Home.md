@@ -24,7 +24,7 @@ The following is the class diagram for Bank ATM application. It has operations l
 
 ### Github Account
 
-1. Created a repository on github
+1. Create a repository on github
 2. clone it to desktop
 3. Add source and documentation directories
 4. commit to master
@@ -33,7 +33,8 @@ The following is the class diagram for Bank ATM application. It has operations l
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assignm1%20pic.PNG)
 
 ### Zenhub
-created board and made 3 milestones with 5 tasks on zenhub and their analytical graph is captured
+
+The process of creating milestones, tasks and their analytical graph is shown step by step in the below images.
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/images/assign3-qn3A1.PNG)
 
@@ -55,7 +56,7 @@ created board and made 3 milestones with 5 tasks on zenhub and their analytical 
 
 ### Analytics Graph for sprint
 
-screen shots of analytical graph
+Once the sprint is completed, a total progress can be viewed on the sprint burn out chart. The progress captured is displayed in the below images.
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/4th%20question%20pics/wiki%20ass-2.PNG)
 
