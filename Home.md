@@ -1,3 +1,6 @@
+### Team Contribution
+We worked as a team and shared the work and later shared the knowledge. Each persons contribution is 50%.
+
 ### Bank ATM Class Diagram
 
 The following is the class diagram for Bank ATM application. It has operations like a user can swipe the card and then select savings or checkings account. The card will be declined if its a invalid one. Next, the user can select services like money transactions or change pin. If user selects transactions, then he/she can do various transactions like deposit, withdraw, transfer. User can do ATM to ATM transfer or ATM to phone transfer. If user selects change pin option, then he/she has to enter old pin and new pin. At the end a transaction slip will be printed for any type of operation.
@@ -5,8 +8,6 @@ The following is the class diagram for Bank ATM application. It has operations l
 ![atm](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/Bank%20ATM/BANK%20ATM.png)
 
 
-### Team Contribution
-We worked as a team and shared the work and later shared the knowledge. Each persons contribution is 50%.
 
 ### Andriod studio Hello World Programme
 a.Create new project
