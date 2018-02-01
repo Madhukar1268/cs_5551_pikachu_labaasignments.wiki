@@ -1,3 +1,6 @@
+### Team Contribution
+We worked as a team and shared the work and later shared the knowledge. Each persons contribution is 50%.
+
 ### Andriod studio Hello World Programme
 a.Create new project
 b.Name the activity as hello wordld
@@ -7,7 +10,9 @@ e.select the device-(phone)Nexus5
 f.after assigning it the preview is displayed in the mobile
 
 Andriod preview.
+
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/andriod%20helloworld/andriod%20preview.PNG)
+
 
 ![](https://github.com/Madhukar1268/cs_5551_pikachu_labaasignments/blob/master/andriod%20helloworld/andriod%20hello%20world.PNG)
 
